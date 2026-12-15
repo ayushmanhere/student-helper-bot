@@ -2,7 +2,11 @@ a simple and efficient bot that helps you create your own messaging rig that ans
 
 
 
-Uploading bandicam 2026-12-15 21-06-52-673.mp4…
+
+
+https://github.com/user-attachments/assets/4b75c09b-6856-4075-816e-4778cbfccf8f
+
+
 
 
 
