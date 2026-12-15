@@ -1,0 +1,1 @@
+a simple and efficient bot that helps you create your own messaging rig that answers all basic information that a student has in his mind related to the institute. For example the timings for the batches, the fees of a particular batch and info on how to contact the institute
