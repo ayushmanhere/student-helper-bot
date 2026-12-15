@@ -2,5 +2,9 @@ a simple and efficient bot that helps you create your own messaging rig that ans
 
 
 
+Uploading bandicam 2026-12-15 21-06-52-673.mp4…
+
+
+
 now for the notes button to work just put the notes in the folder named "notes" with the .py file
 classify the notes using different names for the folder and put the pdf file in each seperate folder that's it enjoy
